@@ -1,0 +1,15 @@
+{
+  "description": "Example evaluation dataset for PDF Chat. Expected sources use 'filename:page'.",
+  "questions": [
+    {
+      "question": "What does the attention mechanism do?",
+      "expected_answer": "The attention mechanism allows models to focus on relevant parts of the input.",
+      "expected_sources": ["transformers.pdf:1"]
+    },
+    {
+      "question": "How do transformers capture relationships between positions?",
+      "expected_answer": "Transformers use self-attention to capture relationships between all positions.",
+      "expected_sources": ["transformers.pdf:2"]
+    }
+  ]
+}
